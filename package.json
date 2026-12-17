@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-surveyninja",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n community node for SurveyNinja: start workflows from new survey responses, list surveys and read responses",
 	"license": "MIT",
 	"homepage": "https://github.com/SurveyNinjaio/n8n-nodes-surveyninja#readme",
