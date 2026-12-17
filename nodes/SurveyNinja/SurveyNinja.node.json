@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-surveyninja.surveyNinja",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Communication"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/surveyninjaio/n8n-nodes-surveyninja#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/surveyninjaio/n8n-nodes-surveyninja#readme"
+			}
+		]
+	}
+}
