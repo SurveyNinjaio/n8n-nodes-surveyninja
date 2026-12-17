@@ -6,12 +6,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://github.com/surveyninjaio/n8n-nodes-surveyninja#credentials"
+				"url": "https://github.com/SurveyNinjaio/n8n-nodes-surveyninja#credentials"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://github.com/surveyninjaio/n8n-nodes-surveyninja#readme"
+				"url": "https://github.com/SurveyNinjaio/n8n-nodes-surveyninja#readme"
 			}
 		]
 	}

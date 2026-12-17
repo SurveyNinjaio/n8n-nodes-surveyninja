@@ -16,7 +16,7 @@ export class SurveyNinjaApi implements ICredentialType {
 		dark: 'file:../icons/surveyninja.dark.svg',
 	};
 
-	documentationUrl = 'https://github.com/surveyninjaio/n8n-nodes-surveyninja#credentials';
+	documentationUrl = 'https://github.com/SurveyNinjaio/n8n-nodes-surveyninja#credentials';
 
 	properties: INodeProperties[] = [
 		{

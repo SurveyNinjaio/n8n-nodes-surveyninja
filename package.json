@@ -3,7 +3,7 @@
 	"version": "0.1.0",
 	"description": "n8n community node for SurveyNinja: start workflows from new survey responses, list surveys and read responses",
 	"license": "MIT",
-	"homepage": "https://github.com/surveyninjaio/n8n-nodes-surveyninja#readme",
+	"homepage": "https://github.com/SurveyNinjaio/n8n-nodes-surveyninja#readme",
 	"keywords": [
 		"n8n-community-node-package",
 		"n8n",
@@ -20,10 +20,10 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/surveyninjaio/n8n-nodes-surveyninja.git"
+		"url": "git+https://github.com/SurveyNinjaio/n8n-nodes-surveyninja.git"
 	},
 	"bugs": {
-		"url": "https://github.com/surveyninjaio/n8n-nodes-surveyninja/issues"
+		"url": "https://github.com/SurveyNinjaio/n8n-nodes-surveyninja/issues"
 	},
 	"scripts": {
 		"build": "n8n-node build",
