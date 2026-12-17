@@ -98,3 +98,19 @@ test('a simplified response has no IP, country or browser and keeps repeated tit
 	assert.equal(simple.survey_id, 7);
 	assert.ok(!JSON.stringify(simple).includes('1.2.3.4'));
 });
+
+test('a rating comes as text, as in the trigger, and an empty one stays null', () => {
+	const { responses } = simplifyResponse(
+		{
+			id: 1,
+			answers: [
+				{ type: 'rating', title: 'Rate us', result: 4 },
+				{ type: 'rating', title: 'Zero', result: { value: 0 } },
+				{ type: 'rating', title: 'Skipped', result: null },
+			],
+		},
+		'7',
+	);
+
+	assert.deepEqual(responses, { 'Rate us': '4', Zero: '0', Skipped: null });
+});

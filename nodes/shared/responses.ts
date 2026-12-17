@@ -75,7 +75,9 @@ export function simplifyResponse(response: IDataObject, surveyId: string): IData
 		for (let number = 2; Object.prototype.hasOwnProperty.call(responses, title); number++)
 			title = `${base} ${number}`;
 
-		responses[title] = formatResult(item.result);
+		// Ratings come as numbers here and as text in the trigger: always give text.
+		const answer = formatResult(item.result);
+		responses[title] = typeof answer === 'number' ? String(answer) : answer;
 	}
 
 	return {

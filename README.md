@@ -56,7 +56,7 @@ The key acts on your behalf with your permissions. Delete it on the same page to
 | Response | Get       | Reads one response by its ID                                |
 | Response | Get Many  | Reads the responses to a survey, filtered by status or date |
 
-With **Simplify** on, answers come as text under the question titles. Turn it off to get the raw data of the API, including scores and the technical data of the respondent. In this node, dates are in the time zone of the survey owner, and `extra_params` holds every parameter the survey link was opened with.
+With **Simplify** on, answers come as text under the question titles. Turn it off to get the raw data of the API, including scores and the technical data of the respondent. In this node, dates are in the time zone of the survey owner, without an offset (the trigger sends UTC), and `extra_params` holds every parameter the survey link was opened with.
 
 Pair comparisons, click tests, highlighted areas, 3D matrices, semantic differentials and allocation sliders have no text form here and come as JSON with internal IDs; the trigger sends them as text. An audio or video answer comes as its transcript, or empty until the transcript is ready.
 
